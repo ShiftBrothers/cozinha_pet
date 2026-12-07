@@ -4,5 +4,12 @@
       "*": false,
       "main": true
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/qr",
+      "destination": "https://cozinhapets.com.br/",
+      "permanent": false
+    }
+  ]
 }
