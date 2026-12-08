@@ -78,7 +78,7 @@ export const Footer: React.FC = () => {
         {/* Divider */}
         <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-neutral-500 text-xs">
-            © {currentYear} CozinhaPet. Todos os direitos reservados.
+            © <span suppressHydrationWarning>{currentYear}</span> CozinhaPet. Todos os direitos reservados.
           </p>
         </div>
       </div>
