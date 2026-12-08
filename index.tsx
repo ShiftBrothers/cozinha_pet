@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
+import { normalizePath } from './config/routes';
 import '@fontsource-variable/roboto-slab';
 import './index.css';
 
@@ -11,7 +12,7 @@ if (!rootElement) {
 
 const app = (
   <React.StrictMode>
-    <App />
+    <App path={normalizePath(window.location.pathname)} />
   </React.StrictMode>
 );
 

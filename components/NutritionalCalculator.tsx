@@ -261,11 +261,14 @@ const initialProfile: PetProfile = { name: '', species: 'dog', weight: 10, age: 
 interface NutritionalCalculatorProps {
   degustationKit?: 'kit_degust_150' | 'kit_degust_250' | null;
   clearDegustationKit?: () => void;
+  /** Esconde o título da seção (quando a página já tem um H1 equivalente). */
+  hideHeader?: boolean;
 }
 
 export const NutritionalCalculator: React.FC<NutritionalCalculatorProps> = ({
   degustationKit,
-  clearDegustationKit
+  clearDegustationKit,
+  hideHeader = false,
 }) => {
   const [step, setStep] = useState<Step>(1);
   const [profile, setProfile] = useState<PetProfile>(initialProfile);
@@ -434,9 +437,17 @@ export const NutritionalCalculator: React.FC<NutritionalCalculatorProps> = ({
   const lineLabel = isSenior ? 'Linha Sênior' : 'Linha Adulto';
 
   return (
-    <section id="calculadora" ref={ref} className="py-20 md:py-32 bg-white relative overflow-hidden">
+    <section id="calculadora" ref={ref} className={`${hideHeader ? 'pt-12 pb-20 md:pb-32' : 'py-20 md:py-32'} bg-white relative overflow-hidden scroll-mt-20`}>
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-sage/5 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/4"></div>
       <div className={`max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+        {hideHeader && (
+          <div className="text-center mb-10">
+            <h2 className="inline-flex items-center gap-2 bg-brand-redLight text-brand-red px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider border border-brand-red/10">
+              <Calculator size={14} aria-hidden="true" /> Calculadora de Porções
+            </h2>
+          </div>
+        )}
+        {!hideHeader && (
         <div className="text-center mb-12 md:mb-16">
           <div className="inline-flex items-center gap-2 bg-brand-redLight text-brand-red px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-semibold uppercase tracking-wider mb-6 border border-brand-red/10">
             <Calculator size={14} /> Calculadora de Porções
@@ -446,6 +457,7 @@ export const NutritionalCalculator: React.FC<NutritionalCalculatorProps> = ({
           </h2>
           <p className="text-neutral-500 text-base md:text-lg max-w-2xl mx-auto">Informe peso, idade e nível de atividade e veja, em menos de 1 minuto, a porção diária em gramas, as calorias e o cardápio indicado para o seu cão.</p>
         </div>
+        )}
 
         {/* Progress */}
         <div className="max-w-2xl mx-auto mb-10">
@@ -609,7 +621,7 @@ export const NutritionalCalculator: React.FC<NutritionalCalculatorProps> = ({
                       </div>
                     </div>
                     <a
-                      href="#parceiros"
+                      href="/#parceiros"
                       className="flex items-center justify-center gap-2 w-full bg-brand-sage text-white py-3 rounded-xl font-bold text-sm transition-all duration-150 hover:bg-brand-sageDark hover:scale-[1.02] active:scale-95 shadow-md"
                     >
                       <Users size={16} /> Ver Nutricionistas Parceiras

@@ -5,6 +5,7 @@ export default {
     "./index.tsx",
     "./App.tsx",
     "./components/**/*.{ts,tsx}",
+    "./pages/**/*.{ts,tsx}",
     "./config/**/*.ts",
   ],
   theme: {

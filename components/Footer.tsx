@@ -37,13 +37,14 @@ export const Footer: React.FC = () => {
             <p className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Navegação</p>
             <ul className="space-y-2">
               {[
-                { label: 'Como Funciona', href: '#como-funciona' },
-                { label: 'Calculadora de Porções', href: '#calculadora' },
-                { label: 'Cardápios', href: '#cardapios' },
-                { label: 'Kit Degustação', href: '#kit-degustacao' },
-                { label: 'Parceiros', href: '#parceiros' },
-                { label: 'Dicas', href: '#conhecimento' },
-                { label: 'Perguntas Frequentes', href: '#perguntas-frequentes' },
+                { label: 'Início', href: '/' },
+                { label: 'Como Funciona', href: '/como-funciona' },
+                { label: 'Calculadora de Porções', href: '/calculadora' },
+                { label: 'Cardápios', href: '/cardapios' },
+                { label: 'Kit Degustação', href: '/#kit-degustacao' },
+                { label: 'Parceiros', href: '/#parceiros' },
+                { label: 'Dicas', href: '/#conhecimento' },
+                { label: 'Perguntas Frequentes', href: '/perguntas-frequentes' },
               ].map((item) => (
                 <li key={item.label}>
                   <a
