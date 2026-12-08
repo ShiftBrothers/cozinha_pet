@@ -12,7 +12,7 @@ export const Navbar: React.FC = () => {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
-      const sections = ['hero', 'calculadora', 'planos', 'kit-degustacao', 'parceiros', 'conhecimento'];
+      const sections = ['hero', 'como-funciona', 'calculadora', 'cardapios', 'planos', 'kit-degustacao', 'parceiros', 'conhecimento', 'perguntas-frequentes'];
       for (const id of sections.reverse()) {
         const el = document.getElementById(id);
         if (el && window.scrollY >= el.offsetTop - 200) {
@@ -36,9 +36,11 @@ export const Navbar: React.FC = () => {
   }, [mobileMenuOpen]);
 
   const navLinks = [
+    { label: 'Como Funciona', href: '#como-funciona', id: 'como-funciona' },
+    { label: 'Cardápios', href: '#cardapios', id: 'cardapios' },
     { label: 'Kit Degustação', href: '#kit-degustacao', id: 'kit-degustacao' },
     { label: 'Parceiros', href: '#parceiros', id: 'parceiros' },
-    { label: 'Blog', href: '#conhecimento', id: 'conhecimento' },
+    { label: 'Dúvidas', href: '#perguntas-frequentes', id: 'perguntas-frequentes' },
   ];
 
   return (
@@ -55,7 +57,7 @@ export const Navbar: React.FC = () => {
           </div>
 
           {/* Desktop Links */}
-          <div className="hidden md:flex items-center space-x-6 lg:space-x-10">
+          <div className="hidden lg:flex items-center space-x-6 lg:space-x-10">
             <div className="flex items-center space-x-6 lg:space-x-8 text-[11px] lg:text-xs font-semibold uppercase tracking-[0.15em] text-neutral-700">
               {navLinks.map(link => (
                 <a key={link.id} href={link.href} className={`hover:text-brand-red transition-colors relative group py-2 ${activeSection === link.id ? 'text-brand-red' : ''}`}>
@@ -72,7 +74,7 @@ export const Navbar: React.FC = () => {
           </div>
 
           {/* Mobile Toggle — always has a visible background */}
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className={`p-2 rounded-full transition-all duration-300 active:scale-90 ${isScrolled || mobileMenuOpen
@@ -89,7 +91,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Menu — rendered as a sibling to nav, fully independent of nav's opacity/bg */}
       <div
-        className={`fixed inset-0 z-[70] md:hidden transition-all duration-400 ${mobileMenuOpen ? 'pointer-events-auto' : 'pointer-events-none'
+        className={`fixed inset-0 z-[70] lg:hidden transition-all duration-400 ${mobileMenuOpen ? 'pointer-events-auto' : 'pointer-events-none'
           }`}
         aria-hidden={!mobileMenuOpen}
         aria-modal={mobileMenuOpen}

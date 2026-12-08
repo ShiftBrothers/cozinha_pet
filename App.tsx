@@ -9,6 +9,9 @@ import { Testimonials } from './components/Testimonials';
 import { KnowledgePills } from './components/KnowledgePills';
 import { Footer } from './components/Footer';
 import { FloatingButtons } from './components/FloatingButtons';
+import { HowItWorks } from './components/HowItWorks';
+import { Menus } from './components/Menus';
+import { FAQ } from './components/FAQ';
 import { ArrowRight } from 'lucide-react';
 import { WHATSAPP_URL } from './config/site';
 
@@ -46,13 +49,16 @@ const App: React.FC = () => {
       <main className="flex-grow">
         <Hero />
         <SocialProof />
+        <HowItWorks />
         <NutritionalCalculator
           degustationKit={degustationKit}
           clearDegustationKit={() => setDegustationKit(null)}
         />
+        <Menus />
         <PricingComparison onSelectKit={handleSelectKit} />
         <Testimonials />
         <KnowledgePills />
+        <FAQ />
         
         {/* Final CTA Section */}
         <section className="py-20 md:py-32 bg-neutral-900 text-white px-4 sm:px-6 relative overflow-hidden">
@@ -65,7 +71,7 @@ const App: React.FC = () => {
               A saúde dele <span className="italic text-brand-red">não pode</span><br className="hidden sm:block" /> esperar mais um dia.
             </h2>
             <p className="text-neutral-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed font-light">
-              Cada dia com ração industrial é um dia a menos ao lado dele. Junte-se a milhares de tutores que escolheram investir em longevidade.
+              Comida de verdade, preparada com ingredientes grau humano e entregue na sua casa em Curitiba e região. Comece pelo cálculo da porção ideal.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

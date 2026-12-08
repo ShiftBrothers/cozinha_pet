@@ -251,7 +251,7 @@ export const Testimonials: React.FC = () => {
             <Award size={14} /> Validação Profissional
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-neutral-900 mb-4 leading-tight">
-            Conheça Nossos Parceiros
+            Veterinárias e parceiros da CozinhaPet
           </h2>
           <p className="text-neutral-500 text-base md:text-lg max-w-2xl mx-auto">
             Conectados pelo mesmo propósito: a saúde e a felicidade do seu pet!

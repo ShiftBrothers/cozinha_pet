@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
               <Logo />
             </div>
             <p className="text-neutral-400 text-sm leading-relaxed max-w-sm">
-              Alimentação natural premium desenvolvida por nutrólogos veterinários. Cada refeição é uma decisão sobre quanto tempo ele ficará ao seu lado.
+              Alimentação natural para cães em Curitiba e Região Metropolitana, com ingredientes grau humano e cardápios validados por médicas veterinárias.
             </p>
             <div className="flex gap-3 mt-6">
               <a
@@ -34,13 +34,16 @@ export const Footer: React.FC = () => {
 
           {/* Links */}
           <div>
-            <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Navegação</h4>
+            <p className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Navegação</p>
             <ul className="space-y-2">
               {[
-                { label: 'Planos', href: '#planos' },
+                { label: 'Como Funciona', href: '#como-funciona' },
+                { label: 'Calculadora de Porções', href: '#calculadora' },
+                { label: 'Cardápios', href: '#cardapios' },
                 { label: 'Kit Degustação', href: '#kit-degustacao' },
                 { label: 'Parceiros', href: '#parceiros' },
-                { label: 'Blog', href: '#conhecimento' },
+                { label: 'Dicas', href: '#conhecimento' },
+                { label: 'Perguntas Frequentes', href: '#perguntas-frequentes' },
               ].map((item) => (
                 <li key={item.label}>
                   <a
@@ -57,7 +60,7 @@ export const Footer: React.FC = () => {
 
           {/* Contact */}
           <div>
-            <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Contato</h4>
+            <p className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Contato</p>
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-neutral-400 text-sm">
                 <Phone size={15} className="mt-0.5 shrink-0 text-brand-blue" />

@@ -49,7 +49,7 @@ const AnimatedCounter: React.FC<{ target: number; suffix?: string; prefix?: stri
 export const SocialProof: React.FC = () => {
   const stats = [
     {
-      label: 'De expectativa de vida a mais',
+      label: 'De vida a mais em estudo com 522 cães*',
       value: 2.7,
       suffix: ' anos',
       prefix: '+',
