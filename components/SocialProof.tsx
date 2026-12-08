@@ -89,6 +89,10 @@ export const SocialProof: React.FC = () => {
               <img
                 src="/fica_comigo.webp"
                 alt="Instituto Fica Comigo"
+                width={258}
+                height={195}
+                loading="lazy"
+                decoding="async"
                 className="h-16 md:h-20 w-auto object-contain"
               />
             </a>
@@ -101,6 +105,10 @@ export const SocialProof: React.FC = () => {
               <img
                 src="/dnaanimal-icon.webp"
                 alt="DNA Animal"
+                width={256}
+                height={256}
+                loading="lazy"
+                decoding="async"
                 className="h-24 md:h-32 w-auto object-contain"
               />
             </a>

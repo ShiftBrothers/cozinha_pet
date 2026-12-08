@@ -25,7 +25,6 @@ export const Hero: React.FC = () => {
     video.setAttribute('muted', '');
     video.setAttribute('playsinline', '');
     video.setAttribute('webkit-playsinline', '');
-    video.setAttribute('preload', 'auto');
     video.loop = true;
 
     const tryPlay = () => {
@@ -65,11 +64,13 @@ export const Hero: React.FC = () => {
             <video
               ref={videoCallbackRef}
               src="/video1.mp4"
+              poster="/video1-poster.webp"
               autoPlay
               muted
               loop
               playsInline
-              preload="auto"
+              preload="metadata"
+              aria-label="Preparo das refeições de alimentação natural da CozinhaPet"
               style={{
                 position: 'absolute',
                 top: 0,
@@ -129,21 +130,6 @@ export const Hero: React.FC = () => {
           </div>
 
           <div className="mt-10 md:mt-12 flex flex-col sm:flex-row items-center gap-4 text-xs md:text-sm text-neutral-800/55 justify-center md:justify-start">
-            <div className="flex -space-x-3">
-              {[
-                "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=100",
-                "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=100",
-                "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&q=80&w=100",
-                "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&q=80&w=100"
-              ].map((url, i) => (
-                <img 
-                  key={i} 
-                  src={url} 
-                  className="w-10 h-10 md:w-11 md:h-11 rounded-full border-2 border-brand-cream object-cover shadow-sm" 
-                  alt={`Pet satisfeito ${i + 1}`} 
-                />
-              ))}
-            </div>
             <span className="text-center sm:text-left font-medium">
               <strong className="text-brand-blue">centenas de pets</strong> vivendo mais e melhor com nutrição natural
             </span>

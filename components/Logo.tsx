@@ -8,9 +8,11 @@ interface LogoProps {
 export const Logo: React.FC<LogoProps> = ({ className = "h-10" }) => {
   return (
     <img
-      src="/logo.png"
-      alt="CozinhaPet Logo"
-      className={`object-contain ${className}`}
+      src="/logo.webp"
+      alt="CozinhaPet"
+      width={600}
+      height={100}
+      className={`w-auto object-contain ${className}`}
     />
   );
 };
