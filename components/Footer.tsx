@@ -1,6 +1,7 @@
 import React from 'react';
 import { Logo } from './Logo';
 import { Instagram, Mail, Phone, MapPin, ArrowRight } from 'lucide-react';
+import { EMAIL, INSTAGRAM_URL, PHONE_DISPLAY, WHATSAPP_URL } from '../config/site';
 
 export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -16,11 +17,13 @@ export const Footer: React.FC = () => {
               <Logo />
             </div>
             <p className="text-neutral-400 text-sm leading-relaxed max-w-sm">
-              Alimentação natural premium desenvolvida por nutrólogos veterinários. Cada refeição é uma decisão sobre quanto tempo ele ficará ao seu lado.
+              Alimentação natural para cães em Curitiba e Região Metropolitana, com ingredientes grau humano e cardápios validados por médicas veterinárias.
             </p>
             <div className="flex gap-3 mt-6">
               <a
-                href="#"
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Instagram CozinhaPet"
                 className="w-10 h-10 rounded-full bg-white/5 hover:bg-brand-blue flex items-center justify-center transition-colors"
               >
@@ -31,13 +34,16 @@ export const Footer: React.FC = () => {
 
           {/* Links */}
           <div>
-            <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Navegação</h4>
+            <p className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Navegação</p>
             <ul className="space-y-2">
               {[
-                { label: 'Planos', href: '#planos' },
+                { label: 'Como Funciona', href: '#como-funciona' },
+                { label: 'Calculadora de Porções', href: '#calculadora' },
+                { label: 'Cardápios', href: '#cardapios' },
                 { label: 'Kit Degustação', href: '#kit-degustacao' },
                 { label: 'Parceiros', href: '#parceiros' },
-                { label: 'Blog', href: '#conhecimento' },
+                { label: 'Dicas', href: '#conhecimento' },
+                { label: 'Perguntas Frequentes', href: '#perguntas-frequentes' },
               ].map((item) => (
                 <li key={item.label}>
                   <a
@@ -54,15 +60,15 @@ export const Footer: React.FC = () => {
 
           {/* Contact */}
           <div>
-            <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Contato</h4>
+            <p className="text-sm font-bold uppercase tracking-wider text-neutral-300 mb-4">Contato</p>
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-neutral-400 text-sm">
                 <Phone size={15} className="mt-0.5 shrink-0 text-brand-blue" />
-                <span>(41) 98875-2887</span>
+                <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">{PHONE_DISPLAY}</a>
               </li>
               <li className="flex items-start gap-2 text-neutral-400 text-sm">
                 <Mail size={15} className="mt-0.5 shrink-0 text-brand-blue" />
-                <span>cozinhapetcwb@gmail.com</span>
+                <a href={`mailto:${EMAIL}`} className="hover:text-white transition-colors">{EMAIL}</a>
               </li>
               <li className="flex items-start gap-2 text-neutral-400 text-sm">
                 <MapPin size={15} className="mt-0.5 shrink-0 text-brand-blue" />
@@ -75,12 +81,8 @@ export const Footer: React.FC = () => {
         {/* Divider */}
         <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-neutral-500 text-xs">
-            © {currentYear} CozinhaPet. Todos os direitos reservados.
+            © <span suppressHydrationWarning>{currentYear}</span> CozinhaPet. Todos os direitos reservados.
           </p>
-          <div className="flex gap-4">
-            <a href="#" className="text-neutral-500 hover:text-white text-xs transition-colors">Política de Privacidade</a>
-            <a href="#" className="text-neutral-500 hover:text-white text-xs transition-colors">Termos de Uso</a>
-          </div>
         </div>
       </div>
     </footer>

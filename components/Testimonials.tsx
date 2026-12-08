@@ -46,7 +46,11 @@ const PartnerCard: React.FC<{
           >
             <img
               src={partner.image}
-              alt={partner.name}
+              alt={isVet ? `${partner.name}, médica veterinária parceira da CozinhaPet` : `${partner.name}, estabelecimento parceiro da CozinhaPet`}
+              width={480}
+              height={480}
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover group-hover/photo:scale-110 transition-transform duration-500"
             />
             <div className="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover/photo:opacity-100 flex items-center justify-center transition-opacity duration-300">
@@ -247,7 +251,7 @@ export const Testimonials: React.FC = () => {
             <Award size={14} /> Validação Profissional
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-neutral-900 mb-4 leading-tight">
-            Conheça Nossos Parceiros
+            Veterinárias e parceiros da CozinhaPet
           </h2>
           <p className="text-neutral-500 text-base md:text-lg max-w-2xl mx-auto">
             Conectados pelo mesmo propósito: a saúde e a felicidade do seu pet!

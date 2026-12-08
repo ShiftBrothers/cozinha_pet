@@ -14,271 +14,34 @@
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>CozinhaPet</title>
+    <title>Alimentação Natural para Cães em Curitiba | CozinhaPet</title>
     <meta name="description"
-        content="Alimentação natural premium que pode estender a vida do seu pet em até 2.7 anos. Planos personalizados por nutrólogos veterinários com ingredientes 100% grau humano.">
-    <meta name="keywords"
-        content="alimentação natural pet, comida natural cachorro, nutrição pet premium, ração natural, cozinhapet">
-    <meta property="og:title" content="CozinhaPet">
-    <meta property="og:description"
-        content="Cada refeição é uma decisão sobre quanto tempo ele ficará ao seu lado. Descubra o Plano de Vitalidade do seu pet.">
+        content="Comida natural para cães em Curitiba e região: ingredientes grau humano, cardápios validados por veterinárias e entrega em casa. Peça o kit degustação!">
+    <link rel="canonical" href="https://www.cozinhapets.com.br/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#004ea1">
+    <!-- Open Graph / WhatsApp / Facebook -->
     <meta property="og:type" content="website">
-    <link rel="icon" type="image/png" href="/logo_guia.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            blue: '#004ea1',
-                            blueLight: '#e6f0fa',
-                            blueDark: '#003a78',
-                            red: '#da1f26',
-                            redLight: '#feecee',
-                            redDark: '#b0191f',
-                            sage: '#7C9A8E',
-                            sageLight: '#E8F0EC',
-                            sageDark: '#5B7A6E',
-                            earth: '#8B7355',
-                            earthLight: '#F5F0EB',
-                            cream: '#FAF7F2',
-                        },
-                        neutral: {
-                            50: '#fdfbf7',
-                            100: '#f7f2ea',
-                            200: '#ede5d8',
-                            800: '#1a2332',
-                            900: '#001a35',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Roboto Slab', 'serif'],
-                        serif: ['Roboto Slab', 'serif'],
-                    },
-                    animation: {
-                        'bounce-subtle': 'bounce-subtle 3s ease-in-out infinite',
-                        'fade-in-up': 'fade-in-up 0.7s ease-out forwards',
-                        'fade-in': 'fade-in 0.5s ease-out forwards',
-                        'slide-in-left': 'slide-in-left 0.6s ease-out forwards',
-                        'slide-in-right': 'slide-in-right 0.6s ease-out forwards',
-                        'scale-in': 'scale-in 0.5s ease-out forwards',
-                        'counter': 'counter 2s ease-out forwards',
-                        'pulse-soft': 'pulse-soft 2s ease-in-out infinite',
-                        'float': 'float 6s ease-in-out infinite',
-                    },
-                    keyframes: {
-                        'bounce-subtle': {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-10px)' },
-                        },
-                        'fade-in-up': {
-                            '0%': { opacity: '0', transform: 'translateY(30px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' },
-                        },
-                        'fade-in': {
-                            '0%': { opacity: '0' },
-                            '100%': { opacity: '1' },
-                        },
-                        'slide-in-left': {
-                            '0%': { opacity: '0', transform: 'translateX(-40px)' },
-                            '100%': { opacity: '1', transform: 'translateX(0)' },
-                        },
-                        'slide-in-right': {
-                            '0%': { opacity: '0', transform: 'translateX(40px)' },
-                            '100%': { opacity: '1', transform: 'translateX(0)' },
-                        },
-                        'scale-in': {
-                            '0%': { opacity: '0', transform: 'scale(0.9)' },
-                            '100%': { opacity: '1', transform: 'scale(1)' },
-                        },
-                        'pulse-soft': {
-                            '0%, 100%': { opacity: '1' },
-                            '50%': { opacity: '0.7' },
-                        },
-                        'float': {
-                            '0%, 100%': { transform: 'translateY(0px)' },
-                            '50%': { transform: 'translateY(-20px)' },
-                        },
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Roboto Slab', serif;
-            font-weight: 300;
-            /* Use a clean, modern light/regular weight for body */
-            background-color: #FAF7F2;
-            color: #001a35;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        .font-serif {
-            font-family: 'Roboto Slab', serif;
-            font-weight: 800;
-            /* Bold, high-impact weight for titles to stand out */
-        }
-
-        .bento-inner-shadow {
-            box-shadow: inset 0 0 0 1px rgba(0, 78, 161, 0.05);
-        }
-
-        ::selection {
-            background-color: #004ea1;
-            color: white;
-        }
-
-        /* Premium scrollbar */
-        ::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: #FAF7F2;
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: #004ea120;
-            border-radius: 10px;
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-            background: #004ea140;
-        }
-
-        /* Fluid Typography */
-        @media (max-width: 640px) {
-            h1 {
-                font-size: 2.25rem !important;
-            }
-        }
-
-        /* Intersection Observer reveal */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Glassmorphism utility */
-        .glass {
-            background: rgba(255, 255, 255, 0.7);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-
-        /* Gradient text */
-        .gradient-text {
-            background: linear-gradient(135deg, #004ea1, #da1f26);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        /* Progress bar animation */
-        .progress-bar {
-            transition: width 1.5s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        /* Range slider custom */
-        input[type="range"] {
-            -webkit-appearance: none;
-            appearance: none;
-            height: 6px;
-            border-radius: 3px;
-            background: #e6f0fa;
-            outline: none;
-        }
-
-        input[type="range"]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            appearance: none;
-            width: 24px;
-            height: 24px;
-            border-radius: 50%;
-            background: #004ea1;
-            cursor: pointer;
-            box-shadow: 0 2px 8px rgba(0, 78, 161, 0.3);
-            transition: transform 0.2s;
-        }
-
-        input[type="range"]::-webkit-slider-thumb:hover {
-            transform: scale(1.15);
-        }
-
-        /* Smooth anchor scroll */
-        html {
-            scroll-behavior: smooth;
-        }
-
-        /* Animated Checkmark SVG */
-        .checkmark-circle {
-            stroke-dasharray: 166;
-            stroke-dashoffset: 166;
-            stroke-width: 4;
-            stroke-miterlimit: 10;
-            stroke: #10b981;
-            /* Emerald-500 */
-            fill: none;
-            animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
-        }
-
-        .checkmark-wrap {
-            width: 80px;
-            height: 80px;
-            border-radius: 50%;
-            display: block;
-            stroke-width: 4;
-            stroke: #fff;
-            stroke-miterlimit: 10;
-            margin: 20px auto;
-            box-shadow: inset 0px 0px 0px #10b981;
-            animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s forwards;
-        }
-
-        .checkmark-check {
-            transform-origin: 50% 50%;
-            stroke-dasharray: 48;
-            stroke-dashoffset: 48;
-            animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
-        }
-
-        @keyframes stroke {
-            100% {
-                stroke-dashoffset: 0;
-            }
-        }
-
-        @keyframes scale {
-
-            0%,
-            100% {
-                transform: none;
-            }
-
-            50% {
-                transform: scale3d(1.15, 1.15, 1);
-            }
-        }
-
-        @keyframes fill {
-            100% {
-                box-shadow: inset 0px 0px 0px 40px #10b981;
-            }
-        }
-    </style>
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="CozinhaPet">
+    <meta property="og:url" content="https://www.cozinhapets.com.br/">
+    <meta property="og:title" content="Alimentação Natural para Cães em Curitiba | CozinhaPet">
+    <meta property="og:description"
+        content="Refeições naturais com ingredientes grau humano, cardápios validados por veterinárias e entrega em Curitiba e região metropolitana.">
+    <meta property="og:image" content="https://www.cozinhapets.com.br/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CozinhaPet - alimentação natural para cães em Curitiba">
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Alimentação Natural para Cães em Curitiba | CozinhaPet">
+    <meta name="twitter:description"
+        content="Refeições naturais com ingredientes grau humano, cardápios validados por veterinárias e entrega em Curitiba e região metropolitana.">
+    <meta name="twitter:image" content="https://www.cozinhapets.com.br/og-image.jpg">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/logo_guia.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="preload" as="image" href="/video1-poster.webp" type="image/webp" fetchpriority="high">
     <script type="module" src="/index.tsx"></script>
 </head>
 
@@ -291,53 +54,92 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": ["LocalBusiness", "PetStore"],
-      "name": "CozinhaPet",
-      "alternateName": "CozinhaPets",
-      "description": "Alimentação natural, prática e saudável para cães e gatos em Curitiba e região.",
-      "image": "https://www.cozinhapets.com.br/logo.png",
-      "@id": "https://www.cozinhapets.com.br/#business",
-      "url": "https://www.cozinhapets.com.br",
-      "telephone": "+554198875288",
-      "priceRange": "$$",
-      "currenciesAccepted": "BRL",
-      "paymentAccepted": "Pix, Cartão de Crédito",
-      "areaServed": [
+      "@graph": [
         {
-          "@type": "City",
-          "name": "Curitiba",
-          "sameAs": "https://pt.wikipedia.org/wiki/Curitiba"
+          "@type": "Organization",
+          "@id": "https://www.cozinhapets.com.br/#organization",
+          "name": "CozinhaPet",
+          "alternateName": "CozinhaPets",
+          "url": "https://www.cozinhapets.com.br/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.cozinhapets.com.br/logo.png"
+          },
+          "email": "cozinhapetcwb@gmail.com",
+          "telephone": "+55-41-98875-2887",
+          "sameAs": [
+            "https://www.instagram.com/cozinhapet_/"
+          ]
         },
         {
-          "@type": "AdministrativeArea",
-          "name": "Região Metropolitana de Curitiba"
+          "@type": "WebSite",
+          "@id": "https://www.cozinhapets.com.br/#website",
+          "url": "https://www.cozinhapets.com.br/",
+          "name": "CozinhaPet",
+          "inLanguage": "pt-BR",
+          "publisher": { "@id": "https://www.cozinhapets.com.br/#organization" }
         },
         {
-          "@type": "AdministrativeArea",
-          "name": "Paraná"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Curitiba",
-        "addressRegion": "PR",
-        "addressCountry": "BR"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Cardápio de Alimentação Natural Pet",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Assinatura e Kits de Alimentação Natural para Pets"
+          "@type": ["LocalBusiness", "PetStore"],
+          "@id": "https://www.cozinhapets.com.br/#business",
+          "name": "CozinhaPet",
+          "description": "Alimentação natural para cães em Curitiba e região metropolitana, com ingredientes grau humano e cardápios validados por médicas veterinárias.",
+          "url": "https://www.cozinhapets.com.br/",
+          "image": "https://www.cozinhapets.com.br/og-image.jpg",
+          "logo": "https://www.cozinhapets.com.br/logo.png",
+          "telephone": "+55-41-98875-2887",
+          "email": "cozinhapetcwb@gmail.com",
+          "priceRange": "$$",
+          "currenciesAccepted": "BRL",
+          "paymentAccepted": "Pix, Cartão de Crédito",
+          "parentOrganization": { "@id": "https://www.cozinhapets.com.br/#organization" },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Curitiba",
+            "addressRegion": "PR",
+            "addressCountry": "BR"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Curitiba",
+              "sameAs": "https://pt.wikipedia.org/wiki/Curitiba"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Região Metropolitana de Curitiba"
             }
-          }
-        ]
-      },
-      "sameAs": [
-        "https://www.instagram.com/cozinhapet_"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Alimentação Natural para Cães",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "price": "40.00",
+                "priceCurrency": "BRL",
+                "itemOffered": {
+                  "@type": "Product",
+                  "name": "Kit Degustação 150g",
+                  "description": "4 porções de 150g (bovino, frango, suíno e peixe), para cães de pequeno porte."
+                }
+              },
+              {
+                "@type": "Offer",
+                "price": "60.00",
+                "priceCurrency": "BRL",
+                "itemOffered": {
+                  "@type": "Product",
+                  "name": "Kit Degustação 250g",
+                  "description": "4 porções de 250g (bovino, frango, suíno e peixe), para cães de médio e grande porte."
+                }
+              }
+            ]
+          },
+          "sameAs": [
+            "https://www.instagram.com/cozinhapet_/"
+          ]
+        }
       ]
     }
     </script>

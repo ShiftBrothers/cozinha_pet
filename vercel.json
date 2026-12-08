@@ -1,4 +1,6 @@
 {
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "git": {
     "deploymentEnabled": {
       "*": false,
@@ -8,7 +10,7 @@
   "redirects": [
     {
       "source": "/qr",
-      "destination": "https://cozinhapets.com.br/",
+      "destination": "/",
       "permanent": false
     }
   ]

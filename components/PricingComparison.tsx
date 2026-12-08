@@ -64,10 +64,10 @@ export const PricingComparison: React.FC<PricingComparisonProps> = ({ onSelectKi
         <div id="kit-degustacao" className="scroll-mt-24 pt-4">
           <div className="text-center mb-12 md:mb-16">
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-neutral-900 mb-4 leading-tight">
-              Conheça nosso <span className="italic text-brand-red">kit degustação</span>
+              <span className="italic text-brand-red">Kit degustação</span> de comida natural para cachorro
             </h2>
             <p className="text-neutral-500 text-base md:text-lg max-w-2xl mx-auto">
-              O jeito mais fácil de descobrir os sabores favoritos do seu pet. Disponível em dois tamanhos.
+              Prove os 4 sabores da Linha Adulto e descubra o favorito do seu cão. Disponível em dois tamanhos, com entrega em Curitiba e região.
             </p>
           </div>
 

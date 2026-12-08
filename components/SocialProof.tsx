@@ -49,7 +49,7 @@ const AnimatedCounter: React.FC<{ target: number; suffix?: string; prefix?: stri
 export const SocialProof: React.FC = () => {
   const stats = [
     {
-      label: 'De expectativa de vida a mais',
+      label: 'De vida a mais em estudo com 522 cães*',
       value: 2.7,
       suffix: ' anos',
       prefix: '+',
@@ -89,6 +89,10 @@ export const SocialProof: React.FC = () => {
               <img
                 src="/fica_comigo.webp"
                 alt="Instituto Fica Comigo"
+                width={258}
+                height={195}
+                loading="lazy"
+                decoding="async"
                 className="h-16 md:h-20 w-auto object-contain"
               />
             </a>
@@ -101,6 +105,10 @@ export const SocialProof: React.FC = () => {
               <img
                 src="/dnaanimal-icon.webp"
                 alt="DNA Animal"
+                width={256}
+                height={256}
+                loading="lazy"
+                decoding="async"
                 className="h-24 md:h-32 w-auto object-contain"
               />
             </a>
