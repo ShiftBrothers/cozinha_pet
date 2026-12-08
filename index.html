@@ -14,15 +14,30 @@
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>CozinhaPet</title>
+    <title>Alimentação Natural para Cães em Curitiba | CozinhaPet</title>
     <meta name="description"
-        content="Alimentação natural premium que pode estender a vida do seu pet em até 2.7 anos. Planos personalizados por nutrólogos veterinários com ingredientes 100% grau humano.">
-    <meta name="keywords"
-        content="alimentação natural pet, comida natural cachorro, nutrição pet premium, ração natural, cozinhapet">
-    <meta property="og:title" content="CozinhaPet">
-    <meta property="og:description"
-        content="Cada refeição é uma decisão sobre quanto tempo ele ficará ao seu lado. Descubra o Plano de Vitalidade do seu pet.">
+        content="Comida natural para cães em Curitiba e região: ingredientes grau humano, cardápios validados por veterinárias e entrega em casa. Peça o kit degustação!">
+    <link rel="canonical" href="https://www.cozinhapets.com.br/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#004ea1">
+    <!-- Open Graph / WhatsApp / Facebook -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="CozinhaPet">
+    <meta property="og:url" content="https://www.cozinhapets.com.br/">
+    <meta property="og:title" content="Alimentação Natural para Cães em Curitiba | CozinhaPet">
+    <meta property="og:description"
+        content="Refeições naturais com ingredientes grau humano, cardápios validados por veterinárias e entrega em Curitiba e região metropolitana.">
+    <meta property="og:image" content="https://www.cozinhapets.com.br/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CozinhaPet - alimentação natural para cães em Curitiba">
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Alimentação Natural para Cães em Curitiba | CozinhaPet">
+    <meta name="twitter:description"
+        content="Refeições naturais com ingredientes grau humano, cardápios validados por veterinárias e entrega em Curitiba e região metropolitana.">
+    <meta name="twitter:image" content="https://www.cozinhapets.com.br/og-image.jpg">
     <link rel="icon" type="image/png" href="/logo_guia.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -291,53 +306,92 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": ["LocalBusiness", "PetStore"],
-      "name": "CozinhaPet",
-      "alternateName": "CozinhaPets",
-      "description": "Alimentação natural, prática e saudável para cães e gatos em Curitiba e região.",
-      "image": "https://www.cozinhapets.com.br/logo.png",
-      "@id": "https://www.cozinhapets.com.br/#business",
-      "url": "https://www.cozinhapets.com.br",
-      "telephone": "+554198875288",
-      "priceRange": "$$",
-      "currenciesAccepted": "BRL",
-      "paymentAccepted": "Pix, Cartão de Crédito",
-      "areaServed": [
+      "@graph": [
         {
-          "@type": "City",
-          "name": "Curitiba",
-          "sameAs": "https://pt.wikipedia.org/wiki/Curitiba"
+          "@type": "Organization",
+          "@id": "https://www.cozinhapets.com.br/#organization",
+          "name": "CozinhaPet",
+          "alternateName": "CozinhaPets",
+          "url": "https://www.cozinhapets.com.br/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.cozinhapets.com.br/logo.png"
+          },
+          "email": "cozinhapetcwb@gmail.com",
+          "telephone": "+55-41-98875-2887",
+          "sameAs": [
+            "https://www.instagram.com/cozinhapet_/"
+          ]
         },
         {
-          "@type": "AdministrativeArea",
-          "name": "Região Metropolitana de Curitiba"
+          "@type": "WebSite",
+          "@id": "https://www.cozinhapets.com.br/#website",
+          "url": "https://www.cozinhapets.com.br/",
+          "name": "CozinhaPet",
+          "inLanguage": "pt-BR",
+          "publisher": { "@id": "https://www.cozinhapets.com.br/#organization" }
         },
         {
-          "@type": "AdministrativeArea",
-          "name": "Paraná"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Curitiba",
-        "addressRegion": "PR",
-        "addressCountry": "BR"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Cardápio de Alimentação Natural Pet",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Assinatura e Kits de Alimentação Natural para Pets"
+          "@type": ["LocalBusiness", "PetStore"],
+          "@id": "https://www.cozinhapets.com.br/#business",
+          "name": "CozinhaPet",
+          "description": "Alimentação natural para cães em Curitiba e região metropolitana, com ingredientes grau humano e cardápios validados por médicas veterinárias.",
+          "url": "https://www.cozinhapets.com.br/",
+          "image": "https://www.cozinhapets.com.br/og-image.jpg",
+          "logo": "https://www.cozinhapets.com.br/logo.png",
+          "telephone": "+55-41-98875-2887",
+          "email": "cozinhapetcwb@gmail.com",
+          "priceRange": "$$",
+          "currenciesAccepted": "BRL",
+          "paymentAccepted": "Pix, Cartão de Crédito",
+          "parentOrganization": { "@id": "https://www.cozinhapets.com.br/#organization" },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Curitiba",
+            "addressRegion": "PR",
+            "addressCountry": "BR"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Curitiba",
+              "sameAs": "https://pt.wikipedia.org/wiki/Curitiba"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Região Metropolitana de Curitiba"
             }
-          }
-        ]
-      },
-      "sameAs": [
-        "https://www.instagram.com/cozinhapet_"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Alimentação Natural para Cães",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "price": "40.00",
+                "priceCurrency": "BRL",
+                "itemOffered": {
+                  "@type": "Product",
+                  "name": "Kit Degustação 150g",
+                  "description": "4 porções de 150g (bovino, frango, suíno e peixe), para cães de pequeno porte."
+                }
+              },
+              {
+                "@type": "Offer",
+                "price": "60.00",
+                "priceCurrency": "BRL",
+                "itemOffered": {
+                  "@type": "Product",
+                  "name": "Kit Degustação 250g",
+                  "description": "4 porções de 250g (bovino, frango, suíno e peixe), para cães de médio e grande porte."
+                }
+              }
+            ]
+          },
+          "sameAs": [
+            "https://www.instagram.com/cozinhapet_/"
+          ]
+        }
       ]
     }
     </script>

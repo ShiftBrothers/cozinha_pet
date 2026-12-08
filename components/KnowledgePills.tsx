@@ -1,6 +1,6 @@
 
 import React, { useRef, useEffect, useState } from 'react';
-import { AlertTriangle, Beaker, Search, ArrowRight, Clock } from 'lucide-react';
+import { AlertTriangle, Beaker, Search, Clock } from 'lucide-react';
 
 interface KnowledgePill {
   tag: string;
@@ -74,7 +74,7 @@ export const KnowledgePills: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {pills.map((pill, i) => (
-            <article key={i} className="bg-white rounded-2xl p-6 md:p-8 border border-neutral-200/60 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col group cursor-pointer">
+            <article key={i} className="bg-white rounded-2xl p-6 md:p-8 border border-neutral-200/60 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col group">
               {/* Tag */}
               <div className="flex items-center justify-between mb-5">
                 <div className={`inline-flex items-center gap-1.5 ${pill.tagBg} ${pill.tagColor} px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider border ${pill.tagBorder}`}>
@@ -93,15 +93,9 @@ export const KnowledgePills: React.FC = () => {
               </h3>
 
               {/* Excerpt */}
-              <p className="text-sm text-neutral-500 leading-relaxed mb-6 flex-grow">
+              <p className="text-sm text-neutral-500 leading-relaxed flex-grow">
                 {pill.excerpt}
               </p>
-
-              {/* CTA */}
-              <div className="flex items-center gap-2 text-brand-blue font-semibold text-sm group-hover:gap-3 transition-all">
-                Ler artigo completo
-                <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
-              </div>
             </article>
           ))}
         </div>

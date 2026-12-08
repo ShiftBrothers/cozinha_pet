@@ -10,6 +10,7 @@ import { KnowledgePills } from './components/KnowledgePills';
 import { Footer } from './components/Footer';
 import { FloatingButtons } from './components/FloatingButtons';
 import { ArrowRight } from 'lucide-react';
+import { WHATSAPP_URL } from './config/site';
 
 const App: React.FC = () => {
   const [degustationKit, setDegustationKit] = useState<'kit_degust_150' | 'kit_degust_250' | null>(null);
@@ -72,8 +73,8 @@ const App: React.FC = () => {
                 Começar o Plano de Vitalidade
                 <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
               </a>
-              <a href="#" className="bg-transparent border border-neutral-700 text-white px-12 py-5 rounded-full font-semibold text-lg hover:bg-white/5 transition-all w-full sm:w-auto text-center">
-                Falar com Nutricionista
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="bg-transparent border border-neutral-700 text-white px-12 py-5 rounded-full font-semibold text-lg hover:bg-white/5 transition-all w-full sm:w-auto text-center">
+                Tirar dúvidas no WhatsApp
               </a>
             </div>
           </div>

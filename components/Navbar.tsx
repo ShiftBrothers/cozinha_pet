@@ -2,6 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ChevronRight } from 'lucide-react';
 import { Logo } from './Logo';
+import { PHONE_DISPLAY } from '../config/site';
 
 export const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -48,7 +49,7 @@ export const Navbar: React.FC = () => {
         }`}>
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <div className="flex items-center group cursor-pointer">
-            <a href="#hero">
+            <a href="#hero" aria-label="CozinhaPet - voltar ao início">
               <Logo className="h-8 md:h-10 transform group-hover:scale-105 transition-transform" />
             </a>
           </div>
@@ -147,7 +148,7 @@ export const Navbar: React.FC = () => {
               Descobrir Meu Plano
             </a>
             <p className="text-center mt-4 text-neutral-400 font-semibold uppercase text-[9px] tracking-widest">
-              Fale conosco: (41) 98875-2887
+              Fale conosco: {PHONE_DISPLAY}
             </p>
           </div>
         </div>
