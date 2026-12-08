@@ -3,8 +3,11 @@ import React, { useState, useEffect } from 'react';
 import { Menu, X, ChevronRight } from 'lucide-react';
 import { Logo } from './Logo';
 import { PHONE_DISPLAY } from '../config/site';
+import { calculatorHref } from '../config/routes';
+import { usePath } from './PathContext';
 
 export const Navbar: React.FC = () => {
+  const path = usePath();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('');
@@ -36,12 +39,16 @@ export const Navbar: React.FC = () => {
   }, [mobileMenuOpen]);
 
   const navLinks = [
-    { label: 'Como Funciona', href: '#como-funciona', id: 'como-funciona' },
-    { label: 'Cardápios', href: '#cardapios', id: 'cardapios' },
-    { label: 'Kit Degustação', href: '#kit-degustacao', id: 'kit-degustacao' },
-    { label: 'Parceiros', href: '#parceiros', id: 'parceiros' },
-    { label: 'Dúvidas', href: '#perguntas-frequentes', id: 'perguntas-frequentes' },
+    { label: 'Como Funciona', href: '/como-funciona', id: 'como-funciona' },
+    { label: 'Cardápios', href: '/cardapios', id: 'cardapios' },
+    { label: 'Kit Degustação', href: '/#kit-degustacao', id: 'kit-degustacao' },
+    { label: 'Parceiros', href: '/#parceiros', id: 'parceiros' },
+    { label: 'Dúvidas', href: '/perguntas-frequentes', id: 'perguntas-frequentes' },
   ];
+
+  // Página atual, ou seção visível quando o visitante está na home.
+  const isActive = (link: { href: string; id: string }) =>
+    path === link.href || (path === '/' && activeSection === link.id);
 
   return (
     <>
@@ -51,7 +58,7 @@ export const Navbar: React.FC = () => {
         }`}>
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <div className="flex items-center group cursor-pointer">
-            <a href="#hero" aria-label="CozinhaPet - voltar ao início">
+            <a href={path === '/' ? '#hero' : '/'} aria-label="CozinhaPet - voltar ao início">
               <Logo className="h-8 md:h-10 transform group-hover:scale-105 transition-transform" />
             </a>
           </div>
@@ -60,14 +67,14 @@ export const Navbar: React.FC = () => {
           <div className="hidden lg:flex items-center space-x-6 lg:space-x-10">
             <div className="flex items-center space-x-6 lg:space-x-8 text-[11px] lg:text-xs font-semibold uppercase tracking-[0.15em] text-neutral-700">
               {navLinks.map(link => (
-                <a key={link.id} href={link.href} className={`hover:text-brand-red transition-colors relative group py-2 ${activeSection === link.id ? 'text-brand-red' : ''}`}>
+                <a key={link.id} href={link.href} className={`hover:text-brand-red transition-colors relative group py-2 ${isActive(link) ? 'text-brand-red' : ''}`}>
                   {link.label}
-                  <span className={`absolute bottom-0 left-0 h-0.5 bg-brand-red transition-all ${activeSection === link.id ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
+                  <span className={`absolute bottom-0 left-0 h-0.5 bg-brand-red transition-all ${isActive(link) ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
                 </a>
               ))}
             </div>
 
-            <a href="#calculadora" className="bg-brand-blue text-white px-5 lg:px-7 py-2.5 lg:py-3 rounded-full hover:bg-brand-blueDark transition-all flex items-center gap-2 group shadow-lg hover:shadow-brand-blue/20 font-bold text-xs lg:text-sm">
+            <a href={calculatorHref(path)} className="bg-brand-blue text-white px-5 lg:px-7 py-2.5 lg:py-3 rounded-full hover:bg-brand-blueDark transition-all flex items-center gap-2 group shadow-lg hover:shadow-brand-blue/20 font-bold text-xs lg:text-sm">
               Descobrir Meu Plano
               <ChevronRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </a>
@@ -125,7 +132,7 @@ export const Navbar: React.FC = () => {
               <a
                 key={link.id}
                 href={link.href}
-                className={`text-xl font-serif text-neutral-800 py-4 border-b border-neutral-100 flex items-center justify-between transition-all duration-300 hover:text-brand-red group ${activeSection === link.id ? 'text-brand-red' : ''
+                className={`text-xl font-serif text-neutral-800 py-4 border-b border-neutral-100 flex items-center justify-between transition-all duration-300 hover:text-brand-red group ${isActive(link) ? 'text-brand-red' : ''
                   }`}
                 style={{
                   transitionDelay: mobileMenuOpen ? `${80 + i * 50}ms` : '0ms',
@@ -143,7 +150,7 @@ export const Navbar: React.FC = () => {
           {/* CTA at bottom of drawer */}
           <div className="p-6 border-t border-neutral-100 bg-neutral-50/80">
             <a
-              href="#calculadora"
+              href={calculatorHref(path)}
               onClick={() => setMobileMenuOpen(false)}
               className="bg-brand-red text-white w-full py-4 rounded-2xl font-black text-lg shadow-lg hover:bg-brand-redDark transition-colors block text-center active:scale-[0.98]"
             >

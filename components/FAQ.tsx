@@ -8,7 +8,7 @@ const seniorNames = SENIOR_PLANS.map((p) => `${p.name} (${p.protein})`).join(' e
 
 // Respostas em texto puro: são usadas tanto na página quanto no schema FAQPage.
 // Revise com a veterinária responsável antes de alterar respostas sobre saúde.
-const faqs: { q: string; a: string }[] = [
+export const faqs: { q: string; a: string }[] = [
   {
     q: 'O que é alimentação natural para cães?',
     a: 'É a alimentação feita com ingredientes frescos, como carnes, legumes, verduras e cereais, cozidos e balanceados, no lugar da ração seca. Na CozinhaPet, os cardápios usam ingredientes 100% grau humano, não têm conservantes artificiais e são validados por médicas veterinárias.',
@@ -49,30 +49,55 @@ const faqSchema = {
   })),
 };
 
-export const FAQ: React.FC = () => (
-  <section id="perguntas-frequentes" className="py-20 md:py-28 bg-white scroll-mt-20">
+interface FAQProps {
+  /** Mostra só as primeiras N perguntas, com link para a página completa. */
+  limit?: number;
+  /** Esconde o título da seção (quando a página já tem um H1 equivalente). */
+  hideHeader?: boolean;
+}
+
+export const FAQ: React.FC<FAQProps> = ({ limit, hideHeader = false }) => {
+  const items = limit ? faqs.slice(0, limit) : faqs;
+  // O schema FAQPage fica só na página que mostra todas as perguntas.
+  const withSchema = !limit;
+  const Question = hideHeader ? 'h2' : 'h3';
+  return (
+  <section id="perguntas-frequentes" className={`${hideHeader ? 'pt-4 pb-16 md:pb-24' : 'py-20 md:py-28'} bg-white scroll-mt-20`}>
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      {!hideHeader && (
       <div className="text-center mb-12">
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-neutral-900 mb-4 leading-tight">
           Perguntas frequentes sobre <span className="italic text-brand-red">comida natural</span> para cães
         </h2>
       </div>
+      )}
 
       <div className="divide-y divide-neutral-200 border-y border-neutral-200">
-        {faqs.map(({ q, a }) => (
+        {items.map(({ q, a }) => (
           <details key={q} className="group py-5">
             <summary className="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-              <h3 className="text-base md:text-lg font-bold text-neutral-900">{q}</h3>
+              <Question className="text-base md:text-lg font-bold text-neutral-900">{q}</Question>
               <ChevronDown size={20} className="shrink-0 text-neutral-400 transition-transform group-open:rotate-180" aria-hidden="true" />
             </summary>
             <p className="mt-3 text-sm md:text-base text-neutral-600 leading-relaxed">{a}</p>
           </details>
         ))}
       </div>
+
+      {limit && (
+        <div className="text-center mt-10">
+          <a href="/perguntas-frequentes" className="text-brand-blue font-semibold underline underline-offset-4 hover:text-brand-blueDark">
+            Ver todas as perguntas frequentes
+          </a>
+        </div>
+      )}
     </div>
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
-    />
+    {withSchema && (
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
+      />
+    )}
   </section>
-);
+  );
+};
